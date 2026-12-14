@@ -11,6 +11,7 @@ Gosto de back-end, IoT e de transformar problemas reais em sistemas que funciona
 - Painéis para Super Admin, Coordenador e Aluno, com upload de certificados e validação
 - App mobile para o aluno (câmera/galeria/PDF) usando o mesmo backend
 - Senhas com hash scrypt, sessões, logs de auditoria e fila de e-mails
+- Minha parte: OCR dos certificados, código JavaScript, correção de bugs e o machine learning dos gráficos
 
 **🌾 [FrutLog](https://github.com/einstein-neves/FrutLog)**: gestão agrícola com monitoramento IoT em tempo real
 `ESP32 → MQTT → Node.js → Supabase/PostgreSQL → painéis web`
@@ -34,4 +35,4 @@ Gosto de back-end, IoT e de transformar problemas reais em sistemas que funciona
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)
 
 ### 📫 Contato
-📧 hilccer@gmail.com
+[LinkedIn](https://www.linkedin.com/in/hilccer-rocha-de-araujo-melo-a00874349/) · 📧 hilccer@gmail.com
